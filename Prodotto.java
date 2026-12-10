@@ -1,9 +1,9 @@
 class Prodotto
 {
-     private String codice;
-     private String nome;
-     private double prezzo;
-     private int quantita;
+     String codice;
+     String nome;
+     double prezzo;
+     int quantita;
 
      Prodotto (String c, String n, double p, int q)
      {
