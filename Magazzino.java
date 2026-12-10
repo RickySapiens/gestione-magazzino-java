@@ -88,11 +88,6 @@ class Magazzino
                }
           }
 
-          if (maxPrezzo == 0)
-          {
-               return null;
-          } else {
-               return maxPrezzo;
-          }
+          return maxPrezzo;
      }
 }
